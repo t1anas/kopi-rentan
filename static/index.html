@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kopi Rentan</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="toolbar">
+    <button class="icon-btn" id="menuBtn" aria-label="Buka menu"><span class="ms">☰</span></button>
+    <a href="#/" class="brand"><span class="logo">☕</span><span>Kopi Rentan</span></a>
+    <div class="spacer"></div>
+    <form id="searchForm" class="search" autocomplete="off">
+      <span class="ms">🔍</span>
+      <input id="searchInput" placeholder="Cari kopi…" aria-label="Cari">
+    </form>
+    <div class="menu-wrap">
+      <button class="tb-btn" id="accountBtn"><span class="ms">👤</span><span class="hide-sm">Akun</span></button>
+      <div class="dropdown" id="accountMenu"></div>
+    </div>
+    <a class="tb-btn" href="#/keranjang"><span class="ms">🛒</span><span class="hide-sm">Keranjang</span><span class="badge" id="basketCount">0</span></a>
+  </header>
+
+  <nav class="sidenav" id="sidenav">
+    <div class="sidenav-head">☕ Kopi Rentan</div>
+    <a href="#/"><span class="ms">🏪</span>Semua Produk</a>
+    <a href="#/kontak"><span class="ms">💬</span>Kritik &amp; Saran</a>
+    <a href="#/tentang"><span class="ms">ℹ️</span>Tentang Kami</a>
+    <a href="#/profil"><span class="ms">👤</span>Profil Saya</a>
+    <div class="sidenav-foot">v1.3.37 · OWASP Top 10:2025 Edition</div>
+  </nav>
+  <div class="scrim" id="scrim"></div>
+
+  <main id="view"></main>
+
+  <div class="modal" id="modal"><div class="modal-card" id="modalCard"></div></div>
+  <div id="toasts"></div>
+
+  <footer class="foot">Kopi Rentan adalah aplikasi latihan keamanan yang <b>sengaja dibuat rentan</b>. Jangan gunakan di lingkungan produksi.</footer>
+
+  <script src="/static/vendor/kopi-analytics.min.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

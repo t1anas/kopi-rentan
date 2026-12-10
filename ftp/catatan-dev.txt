@@ -1,0 +1,8 @@
+Catatan Developer - Kopi Rentan
+================================
+- [x] Fitur foto profil dari URL (server yang download gambarnya, biar cepat)
+- [x] Endpoint internal /internal/kunci-admin untuk tim ops (aman kok, cuma bisa diakses dari localhost)
+- [ ] Matikan /api/health?verbose=1 sebelum rilis
+- [ ] Ganti kata sandi admin bawaan
+- [ ] Review library analitik baru dari vendor (kopi-analytics v2.4.1) -- belum sempat dicek
+- [ ] Backup konfigurasi lama (kopi-config.bak) harusnya dihapus dari sini

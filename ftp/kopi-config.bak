@@ -1,0 +1,5 @@
+# Backup konfigurasi lama - Kopi Rentan v1.2
+JWT_ALGORITHMS = ["HS256", "none"]   # 'none' dipakai buat testing, lupa dihapus
+JWT_SECRET = "kopi-rahasia-2026"
+ADMIN_DEFAULT_PASSWORD = "(sudah diganti... mungkin)"
+PAYMENT_GATEWAY_FAIL_OPEN = True     # biar pelanggan nggak komplain kalau gateway down
